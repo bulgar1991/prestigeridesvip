@@ -5,7 +5,7 @@ import { PartnerLogo } from './models'
  * The client the site is built for. One folder per client in src/brands/ (brand.json + icons);
  * before the build, `scripts/brand.mjs` copies the chosen one (`BRAND=<folder>`, the Docker build
  * argument from deploy/.env) to src/brands/active.json, so a site never contains another client's
- * brand. The committed active.json is Magnus Drive, used in development.
+ * brand. The committed active.json is Prestige Rides VIP, used in development.
  */
 export interface Brand {
   /** As written in titles, emails and the footer. */

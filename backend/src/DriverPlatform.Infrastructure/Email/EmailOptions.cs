@@ -5,7 +5,7 @@ public sealed class EmailOptions
     public const string SectionName = "Email";
 
     public string FromAddress { get; set; } = "";
-    public string FromName { get; set; } = "Magnus Drive";
+    public string FromName { get; set; } = "Prestige Rides VIP";
     /// <summary>When set, emails are written as .eml files to this folder instead of being sent (development).</summary>
     public string? PickupDirectory { get; set; }
     public string Host { get; set; } = "";

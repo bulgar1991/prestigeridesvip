@@ -1,9 +1,18 @@
 {
-  "name": "Magnus Drive",
-  "shortName": "Magnus Drive",
+  "name": "Prestige Rides VIP",
+  "shortName": "Prestige VIP",
   "tagline": "Private Driver Services",
-  "logo": { "text": "MAGNUS DRIVE", "accent": "DRIVE" },
-  "contact": { "email": "", "phone": "", "whatsapp": "", "address": "" },
+  "logo": {
+    "text": "PRESTIGE",
+    "accent": "",
+    "subline": "RIDES VIP"
+  },
+  "contact": {
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": ""
+  },
   "social": [],
   "partnerLogos": []
 }

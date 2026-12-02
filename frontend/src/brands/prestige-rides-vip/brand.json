@@ -1,11 +1,11 @@
 {
-  "name": "Helvetic VIP Transfer",
-  "shortName": "Helvetic VIP",
+  "name": "Prestige Rides VIP",
+  "shortName": "Prestige VIP",
   "tagline": "Private Driver Services",
   "logo": {
-    "text": "HELVETIC",
+    "text": "PRESTIGE",
     "accent": "",
-    "subline": "VIP TRANSFER"
+    "subline": "RIDES VIP"
   },
   "contact": {
     "email": "",

@@ -7,15 +7,15 @@ public static class BookingReference
     // No 0/O or 1/I/L, so it can be read out over the phone.
     private const string Alphabet = "23456789ABCDEFGHJKMNPQRSTUVWXYZ";
 
-    /// <summary>The brand's letters before the code, e.g. "MD" → "MD-7K3QX9"; set once at startup from Company:ReferencePrefix.</summary>
-    public static string Prefix { get; private set; } = "MD";
+    /// <summary>The brand's letters before the code, e.g. "PR" → "PR-7K3QX9"; set once at startup from Company:ReferencePrefix.</summary>
+    public static string Prefix { get; private set; } = "PR";
 
     public static void UsePrefix(string? prefix) => Prefix = NormalizePrefix(prefix);
 
-    /// <summary>"hv " → "HV"; empty → "MD"; anything but 2–4 letters is refused.</summary>
+    /// <summary>"hv " → "HV"; empty → "PR"; anything but 2–4 letters is refused.</summary>
     public static string NormalizePrefix(string? prefix)
     {
-        var value = string.IsNullOrWhiteSpace(prefix) ? "MD" : prefix.Trim().ToUpperInvariant();
+        var value = string.IsNullOrWhiteSpace(prefix) ? "PR" : prefix.Trim().ToUpperInvariant();
         if (value.Length is < 2 or > 4 || !value.All(char.IsAsciiLetterUpper))
         {
             throw new InvalidOperationException("Company:ReferencePrefix must be 2 to 4 letters, e.g. \"MD\".");

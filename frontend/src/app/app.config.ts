@@ -25,7 +25,7 @@ import { languageInterceptor } from './core/interceptors/language.interceptor'
 import { serverApiInterceptor } from './core/interceptors/server-api.interceptor'
 import { AuthService } from './core/services/auth.service'
 import { SiteContentService } from './core/services/site-content.service'
-import { MagnusPreset } from './theme'
+import { BrandPreset } from './theme'
 import { provideClientHydration } from '@angular/platform-browser'
 
 export const appConfig: ApplicationConfig = {
@@ -54,7 +54,7 @@ export const appConfig: ApplicationConfig = {
     provideAppInitializer(() => inject(SiteContentService).load()),
     providePrimeNG({
       theme: {
-        preset: MagnusPreset,
+        preset: BrandPreset,
         // The site is always dark; `app-dark` is set on <html> in index.html.
         options: { darkModeSelector: '.app-dark' },
       },

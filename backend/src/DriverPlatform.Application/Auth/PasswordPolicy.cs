@@ -10,7 +10,7 @@ public static class PasswordPolicy
 
     private static readonly string[] Common =
     [
-        "password", "123456", "qwerty", "magnusdrive", "magnus", "admin", "letmein", "welcome", "changeme", "iloveyou",
+        "password", "123456", "qwerty", "prestigeridesvip", "prestigerides", "prestige", "admin", "letmein", "welcome", "changeme", "iloveyou",
     ];
 
     public static void Validate(string password, string email)

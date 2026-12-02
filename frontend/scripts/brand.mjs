@@ -1,10 +1,10 @@
 // Before a build: makes the chosen client the active brand (src/brands/active.json), puts its
 // name and icons into index.html, the web app manifest, the app icons and the favicon, and puts
 // the server's main language (SITE_LANGUAGE, English by default) at the root in angular.json. BRAND = a folder in src/brands/; without it,
-// nothing changes (Magnus Drive). Run by `npm run build:site`, so the Docker build does it.
+// Prestige Rides VIP. Run by `npm run build:site`, so the Docker build does it.
 import { copyFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs'
 
-const id = process.env.BRAND || 'magnus-drive'
+const id = process.env.BRAND || 'prestige-rides-vip'
 const dir = `src/brands/${id}`
 if (!existsSync(`${dir}/brand.json`)) {
   console.error(`brand: no ${dir}/brand.json (set BRAND to a folder in src/brands/)`)

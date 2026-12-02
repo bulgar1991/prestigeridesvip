@@ -1,5 +1,5 @@
 /**
- * Magnus Drive palette: black + gold.
+ * Prestige Rides VIP palette: black + gold.
  * Single source for Tailwind (tailwind.config.ts) and the PrimeNG preset
  * (src/app/theme.ts), so both always use the same colors.
  */

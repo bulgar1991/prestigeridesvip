@@ -1,6 +1,6 @@
 # Single-server deployment (a VPS with Docker). Copy .env.example to .env, fill it in, then:
 #   docker compose --env-file .env up -d --build
-name: magnus-drive
+name: prestige-rides-vip
 
 services:
   web:
@@ -9,7 +9,7 @@ services:
       dockerfile: frontend/Dockerfile
       args:
         SITE_DOMAIN: ${SITE_DOMAIN}
-        BRAND: ${BRAND:-magnus-drive}
+        BRAND: ${BRAND:-prestige-rides-vip}
         SITE_LANGUAGE: ${SITE_LANGUAGE:-en}
         SERVICE_AREA: ${SERVICE_AREA:-europe}
         TIME_ZONE: ${TIME_ZONE:-Europe/Rome}
@@ -73,8 +73,8 @@ services:
       Site__TimeZone: ${TIME_ZONE:-Europe/Rome}
       Site__Region: ${REGION:-it}
       Site__Currency: ${CURRENCY:-EUR}
-      Company__ReferencePrefix: ${BOOKING_PREFIX:-MD}
-      Company__InvoicePrefix: ${INVOICE_PREFIX:-MD}
+      Company__ReferencePrefix: ${BOOKING_PREFIX:-PR}
+      Company__InvoicePrefix: ${INVOICE_PREFIX:-PR}
       Email__FromName: ${COMPANY_NAME}
       Company__Address: ${COMPANY_ADDRESS}
       Company__VatNumber: ${COMPANY_VAT_NUMBER}

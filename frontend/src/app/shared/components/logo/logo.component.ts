@@ -15,7 +15,7 @@ export class LogoComponent {
   readonly size = input<'sm' | 'lg'>('sm')
 
   protected readonly parts = splitLogo(BRAND.logo.text, BRAND.logo.accent)
-  /** Second line of a two-line logo (e.g. "VIP TRANSFER" under "HELVETIC"). */
+  /** Second line of a two-line logo (e.g. "RIDES VIP" under "PRESTIGE"). */
   protected readonly subline = BRAND.logo.subline ?? ''
 }
 

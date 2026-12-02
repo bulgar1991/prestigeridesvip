@@ -1,4 +1,4 @@
-# API image. Build from the backend folder: docker build -t magnus-api backend
+# API image. Build from the backend folder: docker build -t prestige-api backend
 FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 WORKDIR /src
 COPY DriverPlatform.slnx ./

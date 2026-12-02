@@ -8,5 +8,5 @@
   </defs>
   <rect width="512" height="512" rx="96" fill="#0B0B0C"/>
   <rect x="28" y="28" width="456" height="456" rx="76" fill="none" stroke="url(#gold)" stroke-width="10" opacity="0.55"/>
-  <path d="M136 364V156l120 132 120-132v208" fill="none" stroke="url(#gold)" stroke-width="44" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M186 372V150H278A62 62 0 0 1 278 274H186" fill="none" stroke="url(#gold)" stroke-width="44" stroke-linecap="square" stroke-linejoin="miter"/>
 </svg>

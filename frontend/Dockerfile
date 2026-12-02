@@ -1,10 +1,10 @@
 # Site image: the Angular build served by Caddy, which also terminates HTTPS and proxies /api.
-# Build from the repository root: docker build -f frontend/Dockerfile --build-arg SITE_DOMAIN=example.it -t magnus-web .
+# Build from the repository root: docker build -f frontend/Dockerfile --build-arg SITE_DOMAIN=example.it -t prestige-web .
 # SITE_DOMAIN goes into the prerendered pages (canonical links, link previews) and the sitemap.
 FROM node:24-alpine AS build
 ARG SITE_DOMAIN
 # The client the site is for: a folder in frontend/src/brands/ (name, logo, contacts, icons).
-ARG BRAND=magnus-drive
+ARG BRAND=prestige-rides-vip
 # The language at the root of the site (it, en, de or fr); the others go under /<code>.
 ARG SITE_LANGUAGE=en
 # Where trips are served: "europe" or ISO country codes, e.g. "it,fr,ch,de".

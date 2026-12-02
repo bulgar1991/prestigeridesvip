@@ -3,15 +3,15 @@
 # tries again every few minutes until it gets one. Runs on your own computer, with the OCI CLI
 # configured (~/.oci/config). See docs/deploy-oracle.md, step 4.
 #
-#   OCI_SUBNET_ID=ocid1.subnet… OCI_SSH_KEY=~/.ssh/oracle_magnus.pub ./oracle-launch.sh
+#   OCI_SUBNET_ID=ocid1.subnet… OCI_SSH_KEY=~/.ssh/oracle_prestige.pub ./oracle-launch.sh
 #
-# Optional: OCI_COMPARTMENT_ID (default: the tenancy in ~/.oci/config), OCI_NAME (magnus-drive),
+# Optional: OCI_COMPARTMENT_ID (default: the tenancy in ~/.oci/config), OCI_NAME (prestige-rides-vip),
 # OCI_SHAPES ("2:12 1:6": OCPUs:GB tried in turn, each round), OCI_RETRY_SECONDS (90).
 set -u
 
 subnet="${OCI_SUBNET_ID:?set OCI_SUBNET_ID to the OCID of the public subnet}"
 ssh_key="${OCI_SSH_KEY:?set OCI_SSH_KEY to your public key file (.pub)}"
-name="${OCI_NAME:-magnus-drive}"
+name="${OCI_NAME:-prestige-rides-vip}"
 shapes="${OCI_SHAPES:-2:12 1:6}"
 wait="${OCI_RETRY_SECONDS:-90}"
 compartment="${OCI_COMPARTMENT_ID:-$(sed -n 's/^tenancy=//p' ~/.oci/config | head -1)}"

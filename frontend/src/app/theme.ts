@@ -3,7 +3,7 @@ import Aura from '@primeuix/themes/aura'
 import { colors, goldScale, surfaceScale } from '../theme/colors'
 
 /** PrimeNG preset built from the same palette as tailwind.config.ts. */
-export const MagnusPreset = definePreset(Aura, {
+export const BrandPreset = definePreset(Aura, {
   semantic: {
     primary: goldScale,
     colorScheme: {

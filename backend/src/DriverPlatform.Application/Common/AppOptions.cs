@@ -6,7 +6,7 @@ public sealed class PaymentsOptions
 
     /// <summary>"Stripe", or "Fake" for development without Stripe keys.</summary>
     public string Provider { get; set; } = "Fake";
-    /// <summary>Where Stripe sends the client back, e.g. "https://magnusdrive.it".</summary>
+    /// <summary>Where Stripe sends the client back, e.g. "https://prestigeridesvip.com".</summary>
     public string FrontendBaseUrl { get; set; } = "http://localhost:4200";
     /// <summary>Stripe's minimum is 30 minutes.</summary>
     public int CheckoutExpiryMinutes { get; set; } = 30;
@@ -19,15 +19,15 @@ public sealed class CompanyOptions
 {
     public const string SectionName = "Company";
 
-    public string Name { get; set; } = "Magnus Drive";
+    public string Name { get; set; } = "Prestige Rides VIP";
     public string Address { get; set; } = "";
     public string VatNumber { get; set; } = "";
     public string TaxCode { get; set; } = "";
     public string Email { get; set; } = "";
     public string Phone { get; set; } = "";
-    public string InvoicePrefix { get; set; } = "MD";
-    /// <summary>Letters before every booking reference ("MD-7K3QX9"): 2 to 4 capital letters.</summary>
-    public string ReferencePrefix { get; set; } = "MD";
+    public string InvoicePrefix { get; set; } = "PR";
+    /// <summary>Letters before every booking reference ("PR-7K3QX9"): 2 to 4 capital letters.</summary>
+    public string ReferencePrefix { get; set; } = "PR";
     public string CreditNotePrefix { get; set; } = "NC";
 }
 

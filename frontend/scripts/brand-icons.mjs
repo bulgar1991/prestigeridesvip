@@ -1,5 +1,5 @@
 // Makes a brand's app icons and favicon from its icon.svg (run after changing the svg, then commit):
-//   node scripts/brand-icons.mjs helvetic-vip-transfer
+//   node scripts/brand-icons.mjs prestige-rides-vip
 import { writeFileSync } from 'node:fs'
 import sharp from 'sharp'
 

@@ -1,4 +1,4 @@
-# Magnus Drive — driver platform
+# Prestige Rides VIP — driver platform
 
 Booking and dispatch platform for private transfers in Italy, built from the business plan
 ("Business Plan – Platformă Taxi & Transfer Italia", Oct 2026).
@@ -290,8 +290,7 @@ What differs is chosen per server in `deploy/.env`:
 | `COMPANY_*` | Company on invoices; `COMPANY_NAME` is also the email sender name and is used on Stripe payments and the partner API page. |
 | `BOOKING_PREFIX`, `INVOICE_PREFIX` | Letters of booking references (`HV-7K3QX9`) and invoice numbers (`HV-2026-000001`), 2–4 letters. |
 
-Clients today: `magnus-drive` (default, used in development) and `helvetic-vip-transfer`
-(helvetic-vip-transfer.com).
+Client: `prestige-rides-vip` (Prestige Rides VIP, the default, also used in development).
 
 **A new client:** copy a folder in `frontend/src/brands/` to a new name, edit `brand.json`, draw
 `icon.svg` (512×512) and run `npm run brand-icons <folder>` for the PNG icons and favicon; commit.

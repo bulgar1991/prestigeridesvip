@@ -13,7 +13,7 @@ const LANGUAGES = ['it', 'en', 'de', 'fr'].map(code => ({
 const site = (process.env.SITE_URL ?? '').replace(/\/+$/, '')
 if (!/^https?:\/\/[^/]+$/.test(site)) {
   console.warn(
-    'seo-files: SITE_URL not set (e.g. https://magnusdrive.it); no sitemap written.'
+    'seo-files: SITE_URL not set (e.g. https://prestigeridesvip.com); no sitemap written.'
   )
   process.exit(0)
 }

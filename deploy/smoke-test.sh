@@ -1,7 +1,7 @@
 #!/bin/sh
 # Read-only checks after a deployment: nothing is booked or paid.
-#   ./smoke-test.sh https://helvetic-vip-transfer.com   (English at the root, the default)
-#   ./smoke-test.sh https://magnusdrive.it it           (a server with SITE_LANGUAGE=it)
+#   ./smoke-test.sh https://prestigeridesvip.com      (English at the root, the default)
+#   ./smoke-test.sh https://prestigeridesvip.com it   (a server with SITE_LANGUAGE=it)
 set -eu
 base="${1:?usage: smoke-test.sh <https://site> [main language, default en]}"
 main="${2:-en}"

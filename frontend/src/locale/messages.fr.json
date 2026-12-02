@@ -485,7 +485,6 @@
     "3875914014212772595": "Entreprise (agence, hôtel, croisière…)",
     "8757962954958495112": "E-mail de contact",
     "7710016683252272985": "URL du webhook (facultatif)",
-    "6980943943970926662": "https://partner.example/hooks/magnus",
     "26123429236252725": "Tarif convenu (% sur le prix public)",
     "4790633942787305792": "Facturation mensuelle (pas de paiement en ligne)",
     "5135897780370265696": "Nous écrivons aux passagers (infos chauffeur, lien d'avis)",
@@ -1632,6 +1631,7 @@
     "6231831394559983732": "À attribuer (ce mois-ci)",
     "6669426836812965158": "Conflits d'horaire à régler",
     "5594220868776255506": "L'heure d'une course a changé après son attribution (par exemple par Booking.com) et un chauffeur ou une voiture se trouve maintenant à deux endroits en même temps. Ouvrez la journée et passez une course à un autre chauffeur ou service.",
-    "3961730698944018580": "Cliquez sur un service pour voir tous ses détails, l'envoyer ou changer son statut."
+    "3961730698944018580": "Cliquez sur un service pour voir tous ses détails, l'envoyer ou changer son statut.",
+    "1809428232012478936": "https://partner.example/hooks/prestige"
   }
 }
