@@ -912,6 +912,7 @@
     "4851230143976488235": "Webhook-Signature",
     "7126301300362948856": "Vous souhaitez proposer {$INTERPOLATION} à vos hôtes ou clients ?",
     "4982440445201081872": "© {$INTERPOLATION} {$INTERPOLATION_1} · Chauffeur privé",
+    "7863477869693858557": "Développé par {$START_LINK}CBL Tech{$CLOSE_LINK}",
     "5920549661358537884": "{$INTERPOLATION}, accueil",
     "6648774830987898748": "Transferts privés avec chauffeur {$area} : aéroports, gares, ports et villes à prix fixe. Votre chauffeur vous attend à l'arrivée.",
     "3659732630787014163": "Réservez un transfert privé {$area} : indiquez le départ et l'arrivée, voyez l'itinéraire et le prix fixe, payez par carte ou PayPal.",

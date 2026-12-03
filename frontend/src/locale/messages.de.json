@@ -912,6 +912,7 @@
     "4851230143976488235": "Webhook-Signature",
     "7126301300362948856": "Möchten Sie {$INTERPOLATION} Ihren Gästen oder Kunden anbieten?",
     "4982440445201081872": "© {$INTERPOLATION} {$INTERPOLATION_1} · Privater Fahrdienst",
+    "7863477869693858557": "Entwickelt von {$START_LINK}CBL Tech{$CLOSE_LINK}",
     "5920549661358537884": "{$INTERPOLATION}, Startseite",
     "6648774830987898748": "Private Transfers mit Fahrer {$area}: Flughäfen, Bahnhöfe, Häfen und Städte zum Festpreis. Ihr Fahrer erwartet Sie bei der Ankunft.",
     "3659732630787014163": "Buchen Sie einen privaten Transfer {$area}: Start und Ziel eingeben, Route und Festpreis sehen, mit Karte oder PayPal bezahlen.",
