@@ -93,14 +93,25 @@ tail -f /tmp/deploy.log           # ends with "DEPLOY EXIT 0"
 then runs `docker-cleanup.sh`, so each deploy removes the build leftovers it made. It stops
 before touching anything if the backup fails. Migrations run when the API starts (one instance).
 
-## 7. Monitoring
+## 8. Maintenance mode
+
+```bash
+sh maintenance.sh on      # public pages: "under maintenance" (503, Retry-After), in it/en/de/fr
+sh maintenance.sh off
+```
+
+Sets `MAINTENANCE` in `.env` and restarts only the web container (no rebuild). Sign-in, the panel
+(`/admin`), driver and customer links, review links and the API keep working, so the team can work
+while visitors see the page. The page is `deploy/maintenance/index.html`.
+
+## 9. Monitoring
 
 - Uptime: an external monitor (UptimeRobot, Better Stack…) on `https://DOMAIN/api/health` every minute.
 - Logs: `docker compose logs api` (structured, to stdout). Watch for `Webhook … failed`,
   `WhatsApp … failed`, `OSRM unavailable`, `Could not email`.
 - Stripe: Dashboard → Webhooks shows failed deliveries.
 
-## 8. Before real traffic
+## 10. Before real traffic
 
 - Maps: the public OSRM and Nominatim servers are for development only. Use a provider or
   self-host, then set `OSRM_BASE_URL` / `NOMINATIM_BASE_URL`. Map tiles: same for

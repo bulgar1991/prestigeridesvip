@@ -25,4 +25,6 @@ RUN npm run build:site
 
 FROM caddy:2-alpine
 COPY deploy/Caddyfile /etc/caddy/Caddyfile
+# Shown instead of the public pages while MAINTENANCE=on (see the Caddyfile).
+COPY deploy/maintenance /maintenance
 COPY --from=build /app/dist/frontend/browser /srv

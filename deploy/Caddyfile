@@ -24,6 +24,26 @@
 		redir * {path} 301
 	}
 
+	# Maintenance (MAINTENANCE=on in .env, then `sh maintenance.sh on`): public pages show
+	# /maintenance/index.html with 503 + Retry-After, so search engines keep the pages indexed.
+	# Still served: the API, sign-in and the panel, driver and customer links, and every file (scripts,
+	# styles, images, sitemap.xml, robots.txt).
+	@maintenance {
+		expression `"{$MAINTENANCE:off}" == "on"`
+		not path /api/*
+		not path_regexp ^(/(it|en|de|fr))?/(login|admin|driver|my-booking|review)(/|$)
+		not path_regexp \.[A-Za-z0-9]+$
+	}
+	handle @maintenance {
+		root * /maintenance
+		rewrite * /index.html
+		header Cache-Control "no-store"
+		header Retry-After "3600"
+		file_server {
+			status 503
+		}
+	}
+
 	handle /api/* {
 		reverse_proxy api:8080
 	}

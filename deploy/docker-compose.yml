@@ -24,6 +24,8 @@ services:
       SITE_DOMAIN: ${SITE_DOMAIN}
       SITE_LANGUAGE: ${SITE_LANGUAGE:-en}
       ACME_EMAIL: ${ACME_EMAIL}
+      # on: visitors see the maintenance page (the panel and the API keep working). See maintenance.sh.
+      MAINTENANCE: ${MAINTENANCE:-off}
     volumes:
       - caddy_data:/data
       - caddy_config:/config
